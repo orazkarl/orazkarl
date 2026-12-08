@@ -1,21 +1,15 @@
-## Orazali Karl | Python Back-End Developer 
+# Orazali Karl — Senior Python Backend Developer
 
-<a href="https://www.instagram.com/okarlitto/">
-  <img align="left" width="25px" src="https://raw.githubusercontent.com/hussainweb/hussainweb/main/icons/instagram.png" />
-</a>
-<a href="https://www.linkedin.com/in/orazali-karl-9536b11a2/">
-  <img align="left" width="25px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
-</a>
+Финтех в Алматы: цифровые тендерные гарантии, ипотека, автокредит.
+Python, FastAPI, PostgreSQL, Kafka, Kubernetes. Микросервисы, Event Sourcing/CQRS.
 
-<br />
-<br />
+Коммерческий код живёт в корпоративном GitLab (NDA) — здесь только пет-проекты.
 
-**languages and tools:**  
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+## Пет-проекты
+- **Helm-чарты** — параметризованные чарты сервисов: probes, limits, деплой. [Код](...)
+- **Keycloak с нуля** — realm, федерация, роли. [Код](...)
+- **Zero-downtime миграции** — поэтапные миграции без простоя + метрики. [Код](...)
 
-
-
+## Связь
+https://t.me/@okarlitto 
+orazkarl99@gmail.com
